@@ -14,7 +14,7 @@ export class YieldRouter {
 
   constructor(config: RouterConfig) {
     this.config = {
-      cacheTtlMs: 60_000,
+      cacheTtlMs: 30_000,
       maxConcurrentFetches: 5,
       ...config,
     };
