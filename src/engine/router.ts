@@ -15,7 +15,7 @@ export class YieldRouter {
   constructor(config: RouterConfig) {
     this.config = {
       cacheTtlMs: 30_000,
-      maxConcurrentFetches: 5,
+      maxConcurrentFetches: 8,
       ...config,
     };
     this.aggregator = new RateAggregator(config.rpcUrl);
