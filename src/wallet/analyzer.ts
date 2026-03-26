@@ -10,7 +10,7 @@ export class WalletAnalyzer {
   constructor(config: AnalyzerConfig) {
     this.config = {
       includeDust: false,
-      dustThresholdUsd: 1.0,
+      dustThresholdUsd: 0.50,
       ...config,
     };
   }
