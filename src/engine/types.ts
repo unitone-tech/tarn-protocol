@@ -62,3 +62,4 @@ export interface RouterConfig {
   cacheTtlMs?: number;
   maxConcurrentFetches?: number;
 }
+// Protocol adapter interface
