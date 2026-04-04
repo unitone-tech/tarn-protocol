@@ -42,6 +42,6 @@ export const FEATURES: FeatureFlags = {
   experimental: {
     paperPortfolio: true,
     historicalRates: true,
-    jupiterRebalance: false,
+    jupiterRebalance: true,
   },
 };
