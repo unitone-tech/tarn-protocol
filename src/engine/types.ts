@@ -63,3 +63,4 @@ export interface RouterConfig {
   maxConcurrentFetches?: number;
 }
 // Protocol adapter interface
+// Slippage calculation utilities
