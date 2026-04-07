@@ -36,7 +36,7 @@ export const FEATURES: FeatureFlags = {
   },
   routing: {
     multiHop: false,
-    slippageAware: true,
+    slippageAware: false,
     mevProtection: false,
   },
   experimental: {
