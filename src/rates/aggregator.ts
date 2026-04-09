@@ -98,3 +98,4 @@ export class RateAggregator {
   }
 }
 
+// Drift protocol: spot market rate derivation
