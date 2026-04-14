@@ -32,3 +32,4 @@ export interface AggregatorConfig {
   decayFactor?: number;
   maxAge?: number;
 }
+// Rate snapshot persistence layer
