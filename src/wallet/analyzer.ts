@@ -81,3 +81,4 @@ export class WalletAnalyzer {
     return [];
   }
 }
+// HHI concentration metric
