@@ -42,3 +42,4 @@ describe('RateAggregator', () => {
     expect(history.window).toBe(60_000);
   });
 });
+
