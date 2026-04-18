@@ -73,3 +73,4 @@ export class TarnClient implements TarnClientInterface {
 }
 
 export type { TarnClientConfig, TarnClientInterface } from './types.js';
+// Multi-protocol route comparison
