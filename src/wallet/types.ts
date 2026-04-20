@@ -32,3 +32,4 @@ export interface AnalyzerConfig {
   includeDust?: boolean;
   dustThresholdUsd?: number;
 }
+// Risk scoring v2
