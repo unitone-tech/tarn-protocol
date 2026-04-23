@@ -20,3 +20,4 @@ export interface TarnClientInterface {
 }
 
 export type { Route, RouteParams, ProtocolId, RateSnapshot, RateHistory, WalletAnalysis, Allocation, SimulationResult };
+
