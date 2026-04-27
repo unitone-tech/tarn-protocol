@@ -70,3 +70,4 @@ npm run test:coverage # Coverage report
 ## License
 
 By contributing, you agree that your contributions will be licensed under the MIT License.
+
