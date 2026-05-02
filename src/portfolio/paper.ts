@@ -96,3 +96,4 @@ export class PaperPortfolio {
     }, 0);
   }
 }
+// Sharpe ratio calculation
