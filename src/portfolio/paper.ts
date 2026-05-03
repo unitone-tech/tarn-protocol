@@ -97,3 +97,4 @@ export class PaperPortfolio {
   }
 }
 // Sharpe ratio calculation
+// Max drawdown estimate
