@@ -101,3 +101,4 @@ export class RateAggregator {
 // Drift protocol: spot market rate derivation
 // MarginFi: bank utilization curve
 // Epoch boundary cache invalidation
+// Meteora DLMM bin array parsing
