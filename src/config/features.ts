@@ -31,7 +31,7 @@ export const FEATURES: FeatureFlags = {
     save: true,
     drift: true,
     marinade: true,
-    meteora: true,
+    meteora: false,
     jito: false,
   },
   routing: {
