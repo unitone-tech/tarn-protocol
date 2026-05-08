@@ -33,3 +33,4 @@ export interface AggregatorConfig {
   maxAge?: number;
 }
 // Rate snapshot persistence layer
+// Historical rate window queries
