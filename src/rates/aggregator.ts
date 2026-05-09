@@ -102,3 +102,4 @@ export class RateAggregator {
 // MarginFi: bank utilization curve
 // Epoch boundary cache invalidation
 // Meteora DLMM bin array parsing
+// Exponential decay weighting v2
