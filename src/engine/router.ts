@@ -146,3 +146,4 @@ export class YieldRouter {
   }
 }
 // Jupiter swap integration placeholder
+// Liquidity depth factor in scoring
