@@ -8,3 +8,4 @@ export type { Route, Pool, Protocol, RouteParams } from './engine/types.js';
 export type { RateSnapshot, RateHistory, RateSource } from './rates/types.js';
 export type { WalletAnalysis, Position, RiskScore } from './wallet/types.js';
 export type { Allocation, SimulationResult, PortfolioSnapshot } from './portfolio/types.js';
+
