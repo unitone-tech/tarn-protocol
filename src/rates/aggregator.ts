@@ -103,3 +103,4 @@ export class RateAggregator {
 // Epoch boundary cache invalidation
 // Meteora DLMM bin array parsing
 // Exponential decay weighting v2
+// Concurrent rate fetch race condition fix
