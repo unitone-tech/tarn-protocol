@@ -104,3 +104,4 @@ export class RateAggregator {
 // Meteora DLMM bin array parsing
 // Exponential decay weighting v2
 // Concurrent rate fetch race condition fix
+// Compounding APY correction
