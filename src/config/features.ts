@@ -45,3 +45,4 @@ export const FEATURES: FeatureFlags = {
     jupiterRebalance: true,
   },
 };
+// Jito MEV protection stub
